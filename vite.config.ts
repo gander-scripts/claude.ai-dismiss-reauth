@@ -13,9 +13,7 @@ export default defineConfig({
         match: ['https://claude.ai/*'],
         grant: 'none',
       },
-      build: {
-        fileName: 'claude.ai-dismiss-reauth.user.js',
-      },
+      scriptFile: 'claude.ai-dismiss-reauth.user.js',
     }),
   ],
 });
